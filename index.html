@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IMC Pro</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+
+    <h1>Calculando seu IMC</h1>
+
+    <div class="inputs">
+        <div class="input-group">
+            <label>Peso (kg)</label>
+            <input type="number" id="peso" placeholder="75">
+        </div>
+
+        <div class="input-group">
+            <label>Altura (cm)</label>
+            <input type="number" id="altura" placeholder="180">
+        </div>
+    </div>
+
+    <button onclick="calcularIMC()">Calcular IMC</button>
+
+    <div class="resultado">
+        <span>Seu IMC</span>
+        <h2 id="imc">--</h2>
+    </div>
+
+    <div class="faixas">
+        <div id="abaixo">Abaixo do peso</div>
+        <div id="ideal">Peso ideal</div>
+        <div id="acima">Acima do peso</div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
